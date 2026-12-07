@@ -253,7 +253,7 @@ public class Inventario : MonoBehaviour
             Image bg = itemSlots[i].GetComponent<Image>();
             if (bg != null)
             {
-                bg.color = (i == selectedIndex) ? new Color(1f, 1f, 0.3f, 1f) : new Color(0.2f, 0.2f, 0.2f, 0.8f);
+                bg.color = (i == selectedIndex) ? new Color(1f, 1f, 0.6f, 1f) : Color.white;
             }
 
             //agregar borde al seleccionado
