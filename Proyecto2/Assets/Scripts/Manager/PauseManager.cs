@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -7,6 +8,9 @@ public class PauseManager : MonoBehaviour
 
     [Header("Panel de Pausa")]
     [SerializeField] private GameObject pauseMenuUI;
+
+    [Header("Panel de Controles")]
+    [SerializeField] private GameObject controlsPanelUI;
 
     [Header("Configuración")]
     [SerializeField] private KeyCode pauseKey = KeyCode.Escape;
@@ -43,9 +47,11 @@ public class PauseManager : MonoBehaviour
             if (pauseMenuUI != null)
                 pauseMenuUI.SetActive(false);
 
+            if (controlsPanelUI != null)
+                controlsPanelUI.SetActive(false);
+
             Time.timeScale = 1f;
             isPaused = false;
-            return;
         }
     }
 
@@ -69,6 +75,10 @@ public class PauseManager : MonoBehaviour
         }
 
         pauseMenuUI.SetActive(true);
+
+        if (controlsPanelUI != null)
+            controlsPanelUI.SetActive(false);
+
         Time.timeScale = 0f;
         isPaused = true;
 
@@ -81,6 +91,9 @@ public class PauseManager : MonoBehaviour
         if (pauseMenuUI != null)
             pauseMenuUI.SetActive(false);
 
+        if (controlsPanelUI != null)
+            controlsPanelUI.SetActive(false);
+
         Time.timeScale = 1f;
         isPaused = false;
 
@@ -88,9 +101,30 @@ public class PauseManager : MonoBehaviour
             Player.Instance.SetCanMove(true);
     }
 
+    // Mostrar panel de controles
+    public void ShowControls()
+    {
+        if (pauseMenuUI != null)
+            pauseMenuUI.SetActive(false);
+
+        if (controlsPanelUI != null)
+            controlsPanelUI.SetActive(true);
+    }
+
+    // Volver al menú de pausa
+    public void BackToPauseMenu()
+    {
+        if (controlsPanelUI != null)
+            controlsPanelUI.SetActive(false);
+
+        if (pauseMenuUI != null)
+            pauseMenuUI.SetActive(true);
+    }
+
     public void GoToMainMenu()
     {
         Time.timeScale = 1f;
+        isPaused = false;
         SceneManager.LoadScene("MainMenuScene");
     }
 }

@@ -594,8 +594,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.18, y: 0.58, z: 0}
-  m_LocalScale: {x: 5, y: 5, z: 5}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.04, y: 0.04, z: 0.04}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1177934505}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -646,7 +646,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Sprite: {fileID: -8923500156023483654, guid: 3271aed76c7c3fe429362d7b715caead, type: 3}
+  m_Sprite: {fileID: -5294292677931375220, guid: f50cbc1d623af2946be8d7a893ac4bb5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1450,6 +1450,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 195
       objectReference: {fileID: 0}
+    - target: {fileID: 898202519456456702, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
+      propertyPath: m_fontSize
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 898202519456456702, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 2574439648337490491, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -1543,8 +1551,12 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029756863523987355, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029756863523987355, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -160.99994
+      value: -192.00012
       objectReference: {fileID: 0}
     - target: {fileID: 5118430191613469771, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_Camera
@@ -1576,11 +1588,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6932049108880329208, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 350.31
+      value: 326
       objectReference: {fileID: 0}
     - target: {fileID: 6932049108880329208, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -39.45
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 7454662738685998869, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_IsActive
@@ -1593,6 +1605,10 @@ PrefabInstance:
     - target: {fileID: 7614740799544889293, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_fontSizeBase
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8138242934343088987, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
+      propertyPath: m_ScreenMatchMode
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8138242934343088987, guid: 0fc5720fd775fb44f9b69f55282fc78d, type: 3}
       propertyPath: m_PresetInfoIsWorld
@@ -1626,11 +1642,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7293340972800962687, guid: 82282027bd3a24844b4822388ca3e7fb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -12.19326
+      value: -12.188439
       objectReference: {fileID: 0}
     - target: {fileID: 7293340972800962687, guid: 82282027bd3a24844b4822388ca3e7fb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.19119
+      value: -0.19120002
       objectReference: {fileID: 0}
     - target: {fileID: 7293340972800962687, guid: 82282027bd3a24844b4822388ca3e7fb, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2253,6 +2269,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1151500031910652208, guid: 733e77848e5f77c4cabdd478291223d1, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -5294292677931375220, guid: f50cbc1d623af2946be8d7a893ac4bb5, type: 3}
+    - target: {fileID: 7501737101121095123, guid: 733e77848e5f77c4cabdd478291223d1, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.09000001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7501737101121095123, guid: 733e77848e5f77c4cabdd478291223d1, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.09000001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7501737101121095123, guid: 733e77848e5f77c4cabdd478291223d1, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.09000001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7501737101121095123, guid: 733e77848e5f77c4cabdd478291223d1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 7501737101121095123, guid: 733e77848e5f77c4cabdd478291223d1, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8249237651293288348, guid: 733e77848e5f77c4cabdd478291223d1, type: 3}
       propertyPath: m_Name
       value: Hombre2 (Organillero)
