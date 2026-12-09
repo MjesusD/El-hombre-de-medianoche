@@ -1743,7 +1743,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjetoPista
   nombrePista: "Primer D\xEDgito"
-  mensajePista: "Detr\xE1s del cuadro hay un n\xFAmero escrito: 5."
+  mensajePista: Cuadro N5
   iconoPista: {fileID: 0}
   destruirDespuesDeUsar: 0
   sonidoEncontrar: {fileID: 8300000, guid: c67fcda79ff58954cb0d9cdb6e1d7831, type: 3}
@@ -2404,17 +2404,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1369806493}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: -7.15133, y: 7.2644796, z: 7.36539}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: -0.9709371, y: 0.9862994, z: 0.99999994}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1754301242}
   m_Father: {fileID: 1856538523}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 13.28, y: -5.77}
+  m_AnchoredPosition: {x: -0.01, y: -0.007}
   m_SizeDelta: {x: 0.09, y: 0.09}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1369806495
@@ -2472,12 +2472,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Sprite: {fileID: -8923500156023483654, guid: 3271aed76c7c3fe429362d7b715caead, type: 3}
+  m_Sprite: {fileID: -6526699138989136589, guid: 304ae5cd3d6c83349b8eba2652c1eabf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.09, y: 0.09}
+  m_Size: {x: 1.66, y: 0.72}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -3376,7 +3376,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjetoPista
   nombrePista: "Segundo D\xEDgito"
-  mensajePista: "Entre las p\xE1ginas del libro te encuentras un n\xFAmero: 7"
+  mensajePista: Los 7 enanitos
   iconoPista: {fileID: 0}
   destruirDespuesDeUsar: 0
   sonidoEncontrar: {fileID: 8300000, guid: c67fcda79ff58954cb0d9cdb6e1d7831, type: 3}
@@ -3398,7 +3398,7 @@ MonoBehaviour:
   canPickup: 0
   inventoryIcon: {fileID: 0}
   interactionPrompt: {fileID: 0}
-  highlightSprite: {fileID: 0}
+  highlightSprite: {fileID: 1369806493}
   onInteract:
     m_PersistentCalls:
       m_Calls:
@@ -3998,7 +3998,7 @@ Transform:
   m_GameObject: {fileID: 2097143249}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -53.291145, y: -13.33966, z: -10.047}
+  m_LocalPosition: {x: -53.300877, y: -13.33965, z: -10.047}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
